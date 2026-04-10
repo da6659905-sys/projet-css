@@ -1,24 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
+</head>    
 <body>
 <!-- implementation de la barre de navigation -->
- <section>
+  <section>
+    <nav>
+    
     <div>
-        <h1>
-            restauran délice
-        </h1>
-    </div><nav>
+        <h1> restaurant délice</h1>
+    </div>
         <ul>
-            <li><a href="">Accueil</a></li>
-      <li><a href="">A-propos</a></li>
-     <li><a href="">Menu</a></li>
-     <li><a href="">Galérie</a></li>
-    <li><a href="">contacts</a></li>
+            <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">A-propos</a></li>
+     <li><a href="#galerie">Galérie</a></li>
+    <li><a href="#contact">contacts</a></li>
 
 
 
@@ -28,7 +28,7 @@
     </nav>
  </section>
  <!-- implementation de la rubrique ou section ou section d'accueil -->
-  <section>
+  <section id="accueil">
     <div>
     <h1>bienvenue dans le restayrant délice</h1>
     <p>Découvrez des savoureux et une ambiance savoureuse</p>
@@ -37,6 +37,7 @@
   </section>
 
   <!-- implementation de la section A-propos -->
+   <section id="a A-propos">
    <div>
     <p>
         découvrez des plats savoureuxet une ambiance savoureuse.
@@ -44,7 +45,8 @@
 Une ambiance qui allie confort et élégance.
 Des plats préparés à la minute, avec passion et créativité.
     </p>
-   </div>
+   </div> 
+</section>
    <!--  implementation de la partie menu -->
      <table border="1">
         <tr>
@@ -55,17 +57,19 @@ Des plats préparés à la minute, avec passion et créativité.
             4 000</td></tr>
      </table>
      <!-- implementation de la galerie -->
-      <section>
+      <section id="galerie">
         <img src="assets/Iimage2.jpg" alt="">
         <img src="assets/image1.jpg" alt="">
         <img src="assets/image3.jpg" alt="">
         <!-- implementation de la section contact -->
-         <form action="">
+         <form action="" id="contact">
             <label for="">Adresse email</label>
             <input type="email" name=" " id="">
-         </form>
-      </section>
+            <label for="">Message</label>
       <textarea name="" id=""></textarea>
       <button>envoyer</button>
+         </form>
+      </section>
+      
 </body>
 </html>
